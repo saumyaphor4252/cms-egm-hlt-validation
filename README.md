@@ -1,6 +1,11 @@
 # cms-egm-hlt-validation
 Scripts used for CMS EGamma HLT Release Validations to produce organized comparison plots.
 
+# CMSSW set-up
+```
+cmsrel CMSSW_16_0_0_pre4; cd CMSSW_16_0_0_pre4; cmsenv
+```
+
 # Usage
 These scripts run on DQMIO files from:
 https://cmsweb.cern.ch/dqm/relval/data/browse/ROOT/RelVal/

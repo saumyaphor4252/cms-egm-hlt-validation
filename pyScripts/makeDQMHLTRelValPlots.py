@@ -82,7 +82,7 @@ def makeRelValPlots(filename,ref_filename,base_output_dir,update,label1,label2):
         if update:
             shutil.rmtree(output_dir)
         else:
-            print "\n",output_dir,"exists already, use --update option to delete it and remake it\n"
+            print(f"\n{output_dir} exists already, use --update option to delete it and remake it\n")
             sys.exit(0)
 
     ROOT.gROOT.ProcessLine(".L rootScripts/makeDQMHLTRelValPlots.C+")
